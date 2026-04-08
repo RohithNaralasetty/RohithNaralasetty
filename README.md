@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+U.S. Consumer Cards Strategy at Citi, focused on growth, customer engagement, and product innovation.
+
+🧠This repository is a collection of projects, experiments, and learnings across:
+
+• AI tools and applications
+
+• Product thinking and prototyping
+
+• Data-driven strategy
+
 <!--
 **RohithNaralasetty/RohithNaralasetty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
